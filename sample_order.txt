@@ -1,0 +1,13 @@
+
+Subject: New Shipment Request
+
+Order ID: ORD105
+Customer: ABC Logistics
+Pickup Location: Indore
+Delivery Location: Mumbai
+Freight Type: Road
+Quantity: 10 cartons
+Pickup Date: 1 December 2026
+
+Please arrange transportation for this shipment.
+Kindly confirm once the order is processed.
