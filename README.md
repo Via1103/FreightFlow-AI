@@ -87,7 +87,7 @@ FrightFlow-AI/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/FreightFlow-AI.git
+git clone https://github.com/Via1103/FreightFlow-AI.git
 cd FreightFlow-AI
 ```
 
